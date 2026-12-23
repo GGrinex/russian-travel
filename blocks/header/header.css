@@ -1,0 +1,12 @@
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin: 28px var(--side) 0;
+}
+
+@media (max-width: 740px) {
+  .header {
+    margin-top: 16px;
+  }
+}

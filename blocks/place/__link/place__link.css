@@ -1,0 +1,8 @@
+.place__link {
+  color: inherit;
+  font-size: 18px;
+}
+
+.place__link:hover {
+  opacity: .75;
+}

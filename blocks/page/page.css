@@ -1,0 +1,23 @@
+.page {
+  background: #2a2c2f;
+  color: #fff;
+  font-family: Inter,Arial,sans-serif;
+  margin: 0 auto;
+  max-width: 1280px;
+  --side: 48px;
+  --gap: 92px;
+}
+
+@media (max-width: 940px) {
+  .page {
+    --side: 24px;
+    --gap: 88px;
+  }
+}
+
+@media (max-width: 740px) {
+  .page {
+    --side: 16px;
+    --gap: 64px;
+  }
+}

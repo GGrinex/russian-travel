@@ -1,0 +1,14 @@
+.footer__link {
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 740px) {
+  .footer__link {
+    font-size: 24px;
+  }
+}
+
+.footer__link:hover {
+  opacity: .75;
+}

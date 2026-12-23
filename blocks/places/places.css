@@ -1,0 +1,20 @@
+.places {
+  margin: var(--gap) auto;
+  width: calc(100% - 2 * var(--side));
+  max-width: 984px;
+  display: grid;
+  gap: 80px;
+}
+
+@media (max-width: 940px) {
+  .places {
+    gap: 73px;
+  }
+}
+
+@media (max-width: 740px) {
+  .places {
+    width: 100%;
+    gap: 50px;
+  }
+}

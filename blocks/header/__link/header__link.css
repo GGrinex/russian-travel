@@ -1,0 +1,15 @@
+.header__link {
+  color: inherit;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+@media (max-width: 740px) {
+  .header__link {
+    font-size: 18px;
+  }
+}
+
+.header__link:hover {
+  opacity: .75;
+}

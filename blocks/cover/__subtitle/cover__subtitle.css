@@ -1,0 +1,14 @@
+.cover__subtitle {
+  margin: 32px 0 0;
+  max-width: 360px;
+  font-size: 18px;
+  line-height: 1.22;
+}
+
+@media (max-width: 740px) {
+  .cover__subtitle {
+    margin-top: 16px;
+    font-size: 14px;
+    max-width: 275px;
+  }
+}
